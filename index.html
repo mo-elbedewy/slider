@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider | Simple & Functional</title>
+    <link rel="stylesheet" href="slider.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Simple Image Slider</h1>
+            <p class="subtitle">A clean, functional image slider for websites</p>
+        </header>
+
+        <!-- Image Slider Section -->
+        <section class="slider-container">
+            <div class="slider">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Mountain Landscape">
+                    <div class="slide-content">
+                        <h3>Beautiful Mountains</h3>
+                        <p>Experience the majestic beauty of mountain landscapes</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="City Skyline">
+                    <div class="slide-content">
+                        <h3>City Skyline</h3>
+                        <p>Modern city architecture and urban landscapes</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Forest Path">
+                    <div class="slide-content">
+                        <h3>Forest Path</h3>
+                        <p>Peaceful walks through serene forest trails</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w-1350&q=80" alt="Night Sky">
+                    <div class="slide-content">
+                        <h3>Starry Night</h3>
+                        <p>The beauty of the night sky and stars</p>
+                    </div>
+                </div>
+                
+                <!-- Slide 5 -->
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Beach Sunset">
+                    <div class="slide-content">
+                        <h3>Beach Sunset</h3>
+                        <p>Relaxing sunset views at the beach</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navigation Buttons -->
+            <button class="slider-btn prev-btn" aria-label="Previous slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" aria-label="Next slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            
+            Dots Indicator
+            <div class="dots-container">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+                <span class="dot" data-slide="4"></span>
+            </div>
+            
+            <!-- Slide Counter -->
+            <div class="slide-counter">
+                <span id="current-slide">1</span> / <span id="total-slides">5</span>
+            </div>
+        </section>
+        
+        Controls Panel
+        <section class="controls-panel">
+            <h2>Slider Controls</h2>
+            <div class="controls">
+                <div class="control-group">
+                    <label for="autoplay-toggle">Autoplay</label>
+                    <div class="toggle-switch">
+                        <input type="checkbox" id="autoplay-toggle" checked>
+                        <span class="toggle-slider"></span>
+                    </div>
+                </div>
+                
+                <div class="control-group">
+                    <label for="speed-control">Slide Speed (ms)</label>
+                    <div class="range-control">
+                        <input type="range" id="speed-control" min="1000" max="10000" value="3000" step="500">
+                        <span id="speed-value">3000</span>
+                    </div>
+                </div>
+                
+                <div class="control-group">
+                    <label for="transition-control">Transition Speed</label>
+                    <div class="range-control">
+                        <input type="range" id="transition-control" min="100" max="1000" value="500" step="50">
+                        <span id="transition-value">500</span>
+                    </div>
+                </div>
+                
+                <div class="buttons-group">
+                    <button id="pause-btn" class="control-btn">
+                        <i class="fas fa-pause"></i> Pause
+                    </button>
+                    <button id="play-btn" class="control-btn">
+                        <i class="fas fa-play"></i> Play
+                    </button>
+                    <button id="reset-btn" class="control-btn">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>Simple Image Slider &copy; 2026</p>
+            <p>Task: Create a basic, functional image slider for a website</p>
+        </footer>
+    </div>
+
+    <script src="slider.js"></script>
+</body>
+</html>
